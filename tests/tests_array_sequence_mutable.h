@@ -8,7 +8,7 @@ TEST_CASE("test_array_sequence_mutable_constructor") {
     CHECK(arr1.GetLength() == 0);
 
     MutableArraySequence<int> arr2(7);
-    CHECK(arr2.GetLength() == 7);
+    CHECK(arr2.GetLength() == 0);
 
     int values[] = {4, 0, 56, -2, 9};
     MutableArraySequence<int> arr3(values, 5);
@@ -79,7 +79,8 @@ TEST_CASE("test_array_sequence_mutable_get_subarray") {
 
 TEST_CASE("test_array_sequence_mutable_set") {
     int values[] = {4, 0, 56, -2, 9};
-    MutableArraySequence<int> arr(5);
+    int values1[] = {0, 0, 0, 0, 0};
+    MutableArraySequence<int> arr(values1, 5);
     for (int i = 1; i < 4; i++) {
         arr.Set(i, values[i]);
     }

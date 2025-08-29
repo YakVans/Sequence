@@ -9,7 +9,7 @@ TEST_CASE("test_dynamic_array_constructor") {
     CHECK(arr1.GetSize() == 0);
 
     DynamicArray<int> arr2(7);
-    CHECK(arr2.GetSize() == 7);
+    CHECK(arr2.GetSize() == 0);
 
     int values[] = {4, 0, 56, -2, 9};
     DynamicArray<int> arr3(values, 5);
@@ -70,7 +70,8 @@ TEST_CASE("test_dynamic_array_get_subarray") {
 
 TEST_CASE("test_dynamic_array_set") {
     int values[] = {4, 0, 56, -2, 9};
-    DynamicArray<int> arr(5);
+    int values1[] = {0, 0, 0, 0, 0};
+    DynamicArray<int> arr(values1, 5);
     for (int i = 1; i < 4; i++) {
         arr.Set(i, values[i]);
     }

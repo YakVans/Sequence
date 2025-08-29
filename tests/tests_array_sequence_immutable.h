@@ -8,7 +8,7 @@ TEST_CASE("test_array_sequence_immutable_constructor") {
     CHECK(arr1.GetLength() == 0);
 
     ImmutableArraySequence<int> arr2(7);
-    CHECK(arr2.GetLength() == 7);
+    CHECK(arr2.GetLength() == 0);
 
     int values[] = {4, 0, 56, -2, 9};
     ImmutableArraySequence<int> arr3(values, 5);

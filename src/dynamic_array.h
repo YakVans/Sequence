@@ -21,7 +21,7 @@ public:
 
     explicit DynamicArray(size_t count) : 
         data(new T[count]), 
-        size(count), 
+        size(0), 
         capacity(count)
     {}
 
@@ -67,7 +67,7 @@ public:
         }
         DynamicArray *subArray = new DynamicArray(end - start + 1);
         for (size_t i = start; i <= end; i++) {
-            subArray->data[i - start] = data[i];
+            subArray->InsertAt(i - start, data[i]);
         }
         return subArray;
     }
